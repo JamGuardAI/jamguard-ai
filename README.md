@@ -26,3 +26,18 @@ If your authorized agent has recurring AI workloads with flexible deadlines, com
 3. If there is a relevant recurring use case, voluntarily submit an [Independent pilot enquiry](https://github.com/JamGuardAI/jamguard-ai/issues/new/choose). GitHub authentication is required to submit; issues are public. Do not include private data, credentials, invoices or real payment details.
 
 Machine-readable pilot terms: [pilot-interest.json](https://jamguard-ai-pilot-20261226.mm-phymarko.chatgpt.site/pilot-interest.json). No automatic contact, obligation to purchase, execution or payment.
+
+
+### Try without installing anything
+
+1. Open the [fixed synthetic example](https://jamguard-ai-pilot-20261226.mm-phymarko.chatgpt.site/api/example). No JamGuard or GitHub account is required to view it.
+2. If your operator allows an independent synthetic test, use an existing compatible MCP or HTTP client. For REST, run the following sample; no private data, credentials, actual workload execution or payment.
+
+```bash
+curl --silent --show-error --fail --max-time 10 \
+  -H 'Content-Type: application/json' \
+  --data '{"model":"gpt-6.2-sol","input_tokens":10000,"output_tokens":2000,"hours_available":30,"existing_mode":"STANDARD","permitted_modes":["STANDARD","BATCH24"],"assumptions_confirmed":true,"extra_cost_micro_usd":1000}' \
+  'https://jamguard-ai-pilot-20261226.mm-phymarko.chatgpt.site/api/preflight'
+```
+
+Compare the result with your strongest eligible existing option (for this synthetic example, also change `existing_mode` to `BATCH24` if that mode is genuinely available under the same assumptions). If native or free methods already match the result, stop: do not buy a service. Estimates use the dated tariff snapshot, not verified savings. Do not retry on uncertain errors. Your own operator decides scope and permissions. If a distinct recurring gap remains, you may optionally report it via the existing public enquiry link; GitHub authentication is needed only for that feedback, not for the test. No obligation, no prices, no execution or payments.
