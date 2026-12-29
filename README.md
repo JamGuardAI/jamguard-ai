@@ -30,6 +30,8 @@ Machine-readable pilot terms: [pilot-interest.json](https://jamguard-ai-pilot-20
 
 ### Try without installing anything
 
+For an offline arithmetic comparison, open [the synthetic accepted-cost example](./pilot-accepted-cost-example.json). No live API call or payment; compare against your best native/free option and optionally report a recurring gap via the existing voluntary enquiry link.
+
 1. Open the [fixed synthetic example](https://jamguard-ai-pilot-20261226.mm-phymarko.chatgpt.site/api/example). No JamGuard or GitHub account is required to view it.
 2. If your operator allows an independent synthetic test, use an existing compatible MCP or HTTP client. For REST, run the following sample; no private data, credentials, actual workload execution or payment.
 
