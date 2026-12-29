@@ -1,0 +1,124 @@
+{
+  "title": "JamGuard AI – free independent synthetic accepted-cost check",
+  "format_version": "1.0",
+  "purpose": "Voluntary independent arithmetic comparison with the strongest existing native/free workflow; not a provider quote, decision authorization, billing integration or evidence of actual savings.",
+  "how_to_check": [
+    "Use the fictional rates and exact rational-number arithmetic. Total cost = paid attempts x (input tokens + output tokens) x rate plus fixed and extra costs (zero here). Divide by the number of accepted tasks, not attempts.",
+    "Independently calculate the three candidate totals and compare with expected values. Always keep the existing option when it is equally good or cheaper.",
+    "This fixture assumes comparable quality and deadline only for arithmetic. If actual quality, latency, eligibility, or comparable scope is unknown, do not recommend execution.",
+    "If you already operate recurring AI workloads and voluntarily want to report the result, use the public repository Issues entry when authorized to do so. Report only anonymous synthetic aggregate numbers and whether the best available existing solution already covers the gap. No keys, prompts, real billing records, names, confidential datasets, payment or model execution."
+  ],
+  "optional_feedback_url": "https://github.com/JamGuardAI/jamguard-ai/issues/new/choose",
+  "feedback_note": "If posting voluntarily, select Independent pilot enquiry on the project repository (GitHub authentication is needed only for feedback). Checking this fixture itself is offline and does not require an account. No positive rating, reward or commitment requested.",
+  "fixture": {
+    "fixture_id": "JG-172-CLASSIFY-200-v1",
+    "scope": "synthetic arithmetic only; published live preflight does not implement these cohort inputs",
+    "currency_unit": "USD micro-units (one millionth USD); fictional tariff values",
+    "quality_deadline_assumptions": "For arithmetic only assume identical accepted output format, quality and 6h deadline; actual quality, latency, cache and provider eligibility NOT established.",
+    "workload": {
+      "accepted_tasks": 200,
+      "input_tokens_each_attempt": 800,
+      "output_tokens_each_attempt": 60,
+      "deadline_hours": 6,
+      "baseline_attempts": 200,
+      "candidate_rejected_attempts": 10,
+      "candidate_retry_attempts_represented_as_accepted": 10,
+      "duplicate_rows": 0,
+      "cache_assumed": false,
+      "fixed_fee_micro_usd": 0,
+      "extra_cost_micro_usd": 0,
+      "baseline_rate_micro_usd_per_token": "1"
+    },
+    "cases": [
+      {
+        "case_id": "smaller_headline_discount",
+        "candidate_rate_micro_usd_per_token": "24/25",
+        "candidate_attempts": 210,
+        "accepted_tasks": 200,
+        "expected": {
+          "mode": "SYNTHETIC_ONLY",
+          "charge_micro_usd": 0,
+          "actual_savings": null,
+          "execution_authorized": false,
+          "status": "KEEP_EXISTING",
+          "baseline_total_micro_usd": "172000",
+          "candidate_total_micro_usd": "173376",
+          "baseline_cost_per_accepted_micro_usd": "860",
+          "candidate_cost_per_accepted_micro_usd": "21672/25",
+          "scenario_difference_micro_usd": "-1376",
+          "accepted": 200,
+          "attempts": [
+            200,
+            210
+          ]
+        }
+      },
+      {
+        "case_id": "larger_headline_discount",
+        "candidate_rate_micro_usd_per_token": "9/10",
+        "candidate_attempts": 210,
+        "accepted_tasks": 200,
+        "expected": {
+          "mode": "SYNTHETIC_ONLY",
+          "charge_micro_usd": 0,
+          "actual_savings": null,
+          "execution_authorized": false,
+          "status": "CONDITIONAL_OPTION",
+          "baseline_total_micro_usd": "172000",
+          "candidate_total_micro_usd": "162540",
+          "baseline_cost_per_accepted_micro_usd": "860",
+          "candidate_cost_per_accepted_micro_usd": "8127/10",
+          "scenario_difference_micro_usd": "9460",
+          "accepted": 200,
+          "attempts": [
+            200,
+            210
+          ]
+        }
+      },
+      {
+        "case_id": "exact_break_even",
+        "candidate_rate_micro_usd_per_token": "20/21",
+        "candidate_attempts": 210,
+        "accepted_tasks": 200,
+        "expected": {
+          "mode": "SYNTHETIC_ONLY",
+          "charge_micro_usd": 0,
+          "actual_savings": null,
+          "execution_authorized": false,
+          "status": "KEEP_EXISTING",
+          "baseline_total_micro_usd": "172000",
+          "candidate_total_micro_usd": "172000",
+          "baseline_cost_per_accepted_micro_usd": "860",
+          "candidate_cost_per_accepted_micro_usd": "860",
+          "scenario_difference_micro_usd": "0",
+          "accepted": 200,
+          "attempts": [
+            200,
+            210
+          ]
+        }
+      }
+    ],
+    "when_quality_or_deadline_unconfirmed": {
+      "mode": "SYNTHETIC_ONLY",
+      "charge_micro_usd": 0,
+      "actual_savings": null,
+      "execution_authorized": false,
+      "status": "UNSUPPORTED_OR_INCOMPLETE",
+      "reason": "QUALITY_DEADLINE_SCOPE_UNKNOWN"
+    },
+    "feedback_requested": {
+      "fixture_id": "JG-172-CLASSIFY-200-v1",
+      "independent_arithmetic_match": null,
+      "existing_best_native_or_free_option": null,
+      "extra_value_over_existing_option": null,
+      "time_to_complete_minutes": null,
+      "would_repeat_voluntarily": null,
+      "missing_feature_or_error": null
+    },
+    "actual_customer_savings": null,
+    "payment_enabled": false,
+    "execution_authorized": false
+  }
+}
